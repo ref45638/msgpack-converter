@@ -1,0 +1,23 @@
+# MsgPack Converter
+
+> Free, open-source online tool that decodes MessagePack (MsgPack) data to JSON and encodes JSON back to MessagePack. It reads and writes the binary payload as Base64, hexadecimal or a Go []byte literal, and every conversion runs locally in the browser.
+
+- URL: https://ref45638.github.io/msgpack-converter/
+- Maintainer: ref45638 (https://github.com/ref45638)
+- License: MIT
+- First published: 2022-05-06. Last updated: 2026-12-30.
+- The data pasted into the converter is processed by JavaScript in the browser and is never uploaded.
+- Example: the JSON text {"compact":true,"schema":0} (27 bytes) is 18 bytes of MessagePack, written as Base64 gqdjb21wYWN0w6ZzY2hlbWEA or as hex 82 a7 63 6f 6d 70 61 63 74 c3 a6 73 63 68 65 6d 61 00.
+
+## Pages
+
+- [MsgPack Converter](https://ref45638.github.io/msgpack-converter/): the converter, a usage guide for each input format, a worked example and the FAQ
+- [MsgPack Converter in Markdown](https://ref45638.github.io/msgpack-converter/index.md): the same guide and FAQ as plain Markdown
+- [About](https://ref45638.github.io/msgpack-converter/about/): who maintains the tool, its history, how it is built, and how to get in touch or report a mistake
+- [Privacy](https://ref45638.github.io/msgpack-converter/privacy/): what happens to converted data and which third-party services the site loads
+
+## Optional
+
+- [Source code on GitHub](https://github.com/ref45638/msgpack-converter): HTML, CSS and JavaScript source, MIT License
+- [MessagePack specification](https://github.com/msgpack/msgpack/blob/master/spec.md): the format definition
+- [@msgpack/msgpack](https://github.com/msgpack/msgpack-javascript): the JavaScript library used for encoding and decoding

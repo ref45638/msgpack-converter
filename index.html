@@ -3,19 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>MsgPack Converter | MsgPack to JSON Decoder and Encoder (Base64/Hex/Byte Array)</title>
+    <title>MsgPack Converter | MsgPack to JSON Decoder and Encoder</title>
     <meta
       name="description"
-      content="A MessagePack converter tool. Decode MsgPack from Base64, Hex, or Go []byte to JSON. Encode JSON back to MsgPack."
+      content="A MessagePack converter tool. Decode MsgPack from Base64, Hex, or Go []byte to JSON. Encode JSON back to MsgPack. Runs locally."
     />
     <meta
       name="keywords"
       content="MessagePack,msgpack,JSON,Decoder,Encoder,Converter,Hex,Hexadecimal,Online Tool,Developer Tools"
     />
+    <meta name="author" content="ref45638" />
 
     <!-- AI 搜尋優化 Meta 標籤 -->
-    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
-    <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large" />
     <meta name="bingbot" content="index, follow" />
     <meta name="CCBot" content="index, follow" />
     <meta name="GPTBot" content="index, follow" />
@@ -38,18 +39,29 @@
     <link rel="alternate" hreflang="en" href="https://ref45638.github.io/msgpack-converter/" />
     <link rel="alternate" hreflang="zh-Hant" href="https://ref45638.github.io/msgpack-converter/" />
     <link rel="alternate" hreflang="x-default" href="https://ref45638.github.io/msgpack-converter/" />
+    <link rel="alternate" type="text/markdown" href="https://ref45638.github.io/msgpack-converter/index.md" title="MsgPack Converter (Markdown)" />
+    <link rel="alternate" type="application/atom+xml" href="https://github.com/ref45638/msgpack-converter/commits/main.atom" title="MsgPack Converter updates (Atom)" />
+    <link rel="describedby" href="https://ref45638.github.io/msgpack-converter/llms.txt" />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MsgPack Converter" />
     <meta property="og:url" content="https://ref45638.github.io/msgpack-converter/" />
-    <meta property="og:title" content="MsgPack Converter | MsgPack to JSON Decoder and Encoder (Base64/Hex/Byte Array)" />
+    <meta property="og:title" content="MsgPack Converter | MsgPack to JSON Decoder and Encoder" />
     <meta property="og:description" content="An easy and simple online tool to decode and encode between MsgPack (in base64, hex or byte array) and JSON." />
+    <meta property="og:image" content="https://ref45638.github.io/msgpack-converter/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="MsgPack Converter: decode MessagePack to JSON and encode JSON back to MessagePack in your browser" />
 
     <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://ref45638.github.io/msgpack-converter/" />
-    <meta property="twitter:title" content="MsgPack Converter | MsgPack to JSON Decoder and Encoder (Base64/Hex/Byte Array)" />
-    <meta property="twitter:description" content="An easy and simple online tool to decode and encode between MsgPack (in base64, hex or byte array) and JSON." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://ref45638.github.io/msgpack-converter/" />
+    <meta name="twitter:title" content="MsgPack Converter | MsgPack to JSON Decoder and Encoder" />
+    <meta name="twitter:description" content="An easy and simple online tool to decode and encode between MsgPack (in base64, hex or byte array) and JSON." />
+    <meta name="twitter:image" content="https://ref45638.github.io/msgpack-converter/og-image.png" />
+    <meta name="twitter:image:alt" content="MsgPack Converter: decode MessagePack to JSON and encode JSON back to MessagePack in your browser" />
 
     <!-- 主要應用程式 Schema -->
     <script type="application/ld+json">
@@ -61,13 +73,18 @@
         "operatingSystem": "Any",
         "applicationCategory": "DeveloperApplication",
         "applicationSubCategory": "Data Conversion Tool",
-        "description": "Free online tool to decode and encode data between MessagePack (MsgPack) and JSON formats. Supports base64, hexadecimal, and byte array inputs/outputs. No installation required.",
+        "description": "A MessagePack converter tool. Decode MsgPack from Base64, Hex, or Go []byte to JSON. Encode JSON back to MsgPack. Runs locally.",
         "url": "https://ref45638.github.io/msgpack-converter/",
+        "image": "https://ref45638.github.io/msgpack-converter/og-image.png",
+        "sameAs": ["https://github.com/ref45638/msgpack-converter"],
+        "license": "https://github.com/ref45638/msgpack-converter/blob/main/LICENSE",
+        "datePublished": "2022-05-06",
+        "dateModified": "2026-12-30",
         "inLanguage": ["en", "zh-Hant"],
         "isAccessibleForFree": true,
         "browserRequirements": "Requires JavaScript enabled",
         "softwareVersion": "2.0",
-        "author": { "@type": "Person", "name": "ref45638", "url": "https://github.com/ref45638" },
+        "author": { "@type": "Person", "@id": "https://ref45638.github.io/msgpack-converter/#author", "name": "ref45638", "url": "https://github.com/ref45638" },
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "featureList": [
           "Decode MsgPack from Base64 to JSON",
@@ -92,15 +109,15 @@
             "name": "What is MessagePack (MsgPack)?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "MessagePack is an efficient binary serialization format. It allows you to exchange data among multiple programming languages like JSON, but it's faster and smaller."
+              "text": "MessagePack, often shortened to MsgPack, is a binary serialization format. It holds the same kind of structured data as JSON but encodes it as compact bytes instead of text, so messages are smaller."
             }
           },
           {
             "@type": "Question",
-            "name": "How to decode MsgPack Base64 to JSON?",
+            "name": "How do I decode MsgPack Base64 to JSON?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Select Base64 format, paste your MsgPack data in the left panel, and click Decode. The JSON result appears in the right panel."
+              "text": "Select Base64, paste the MsgPack data into the MsgPack panel and press Decode. The JSON result appears in the JSON panel."
             }
           },
           {
@@ -108,7 +125,47 @@
             "name": "Is MsgPack Converter free to use?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, MsgPack Converter is completely free to use. It's an open-source tool available on GitHub. No data leaves your browser."
+              "text": "Yes. MsgPack Converter is free and open source under the MIT License, and the source code is on GitHub."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my data uploaded to a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Decoding and encoding are done by JavaScript in your browser, and the converter never sends the contents of either panel anywhere. The privacy page lists the third-party services that the site loads."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I paste a Go byte slice printed with fmt.Println?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Select []byte and paste it as printed, for example [129 161 97 1]. Decimal values, 0x hex values and the []byte{...} literal syntax are all accepted."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is MessagePack smaller than JSON?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MessagePack does not need the quotes, colons, commas and brackets that JSON uses as text. It writes a short type and length prefix instead (one byte for small values), and small integers, true, false and null each take a single byte."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are binary and timestamp values shown?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "JSON has no type for them. A MessagePack binary value is shown as an object that lists its bytes by index, and a timestamp is shown as an ISO 8601 date string. Integers above 9,007,199,254,740,991 lose precision because they are read as JavaScript numbers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which library does the converter use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It uses the @msgpack/msgpack library, the JavaScript implementation published by the MessagePack organization, loaded from the jsDelivr CDN."
             }
           }
         ]
@@ -138,6 +195,12 @@
       <div class="header-inner">
         <h1 class="site-title">MsgPack <span class="title-light">Converter</span></h1>
 
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#guide">Guide</a>
+          <a href="#faq">FAQ</a>
+          <a href="/msgpack-converter/about/">About</a>
+        </nav>
+
         <div class="header-actions">
           <a href="https://github.com/ref45638/msgpack-converter" class="github-link" target="_blank" rel="noopener" aria-label="View on GitHub">
             <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
@@ -156,54 +219,273 @@
       </div>
     </header>
 
-    <!-- Main Content: Split View -->
-    <main class="converter-stage">
-      <!-- LEFT PANEL: MsgPack -->
-      <section class="panel col-msgpack">
-        <div class="panel-header">
-          <label class="panel-label">MsgPack (Binary)</label>
-          <div class="format-selector" id="msgpack-format-selector">
-            <button class="format-btn active" data-format="base64">Base64</button>
-            <button class="format-btn" data-format="hex">Hex</button>
-            <button class="format-btn" data-format="gobyte">[]byte</button>
+    <main>
+      <!-- Converter: Split View -->
+      <section class="converter-stage" aria-label="MsgPack and JSON converter">
+        <!-- LEFT PANEL: MsgPack -->
+        <section class="panel col-msgpack">
+          <div class="panel-header">
+            <label class="panel-label">MsgPack (Binary)</label>
+            <div class="format-selector" id="msgpack-format-selector">
+              <button class="format-btn active" data-format="base64">Base64</button>
+              <button class="format-btn" data-format="hex">Hex</button>
+              <button class="format-btn" data-format="gobyte">[]byte</button>
+            </div>
           </div>
-        </div>
-        <textarea id="msgpack-text" class="code-textarea" placeholder="Paste MsgPack / Output appears here..." spellcheck="false"></textarea>
-        <div class="panel-footer">
-          <button class="small-btn" id="copy-msgpack" title="Copy to clipboard">Copy</button>
-          <div class="error-message" id="msgpack-error"></div>
-        </div>
+          <textarea id="msgpack-text" class="code-textarea" placeholder="Paste MsgPack / Output appears here..." spellcheck="false"></textarea>
+          <div class="panel-footer">
+            <button class="small-btn" id="copy-msgpack" title="Copy to clipboard">Copy</button>
+            <div class="error-message" id="msgpack-error"></div>
+          </div>
+        </section>
+
+        <!-- CENTER ACTIONS -->
+        <section class="col-actions">
+          <button class="action-btn decode-btn" id="decode-btn" title="Decode: MsgPack → JSON">
+            <span class="btn-text">Decode</span>
+            <span class="btn-arrow">→</span>
+          </button>
+
+          <button class="action-btn encode-btn" id="encode-btn" title="Encode: JSON → MsgPack">
+            <span class="btn-arrow">←</span>
+            <span class="btn-text">Encode</span>
+          </button>
+        </section>
+
+        <!-- RIGHT PANEL: JSON -->
+        <section class="panel col-json">
+          <div class="panel-header">
+            <label class="panel-label">JSON (Structure)</label>
+          </div>
+          <textarea id="json-text" class="code-textarea" placeholder="Paste JSON / Output appears here..." spellcheck="false"></textarea>
+          <div class="panel-footer">
+            <button class="small-btn" id="copy-json" title="Copy to clipboard">Copy</button>
+            <div class="error-message" id="json-error"></div>
+          </div>
+        </section>
       </section>
 
-      <!-- CENTER ACTIONS -->
-      <section class="col-actions">
-        <button class="action-btn decode-btn" id="decode-btn" title="Decode: MsgPack → JSON">
-          <span class="btn-text">Decode</span>
-          <span class="btn-arrow">→</span>
-        </button>
-
-        <button class="action-btn encode-btn" id="encode-btn" title="Encode: JSON → MsgPack">
-          <span class="btn-arrow">←</span>
-          <span class="btn-text">Encode</span>
-        </button>
-      </section>
-
-      <!-- RIGHT PANEL: JSON -->
-      <section class="panel col-json">
-        <div class="panel-header">
-          <label class="panel-label">JSON (Structure)</label>
+      <!-- Guide: static content, readable without JavaScript -->
+      <article class="guide" id="guide" lang="en">
+        <div class="guide-lede">
+          <p class="eyebrow">Guide</p>
+          <h2>Decode MessagePack to JSON and encode JSON to MessagePack online</h2>
+          <p class="lede">
+            MsgPack Converter is a free, open-source online tool that decodes MessagePack (MsgPack) data into readable JSON and encodes JSON
+            back into MessagePack. It reads and writes the binary payload in three text formats: Base64, hexadecimal and Go
+            <code>[]byte</code> literals. Every conversion runs locally in your browser, so the data you paste is never uploaded.
+          </p>
+          <p>
+            Choose the format of a payload copied from a log line, a cache entry, a network capture or a debugger, paste it into the
+            MsgPack panel and press Decode. To go the other way, write JSON in the JSON panel and press Encode. There is nothing to
+            install and no account to create.
+          </p>
+          <p class="byline">
+            By <a href="https://github.com/ref45638" rel="author">ref45638</a> · First published
+            <time datetime="2022-05-06">May 6, 2022</time> · Last updated <time datetime="2026-12-30">December 30, 2026</time>
+          </p>
         </div>
-        <textarea id="json-text" class="code-textarea" placeholder="Paste JSON / Output appears here..." spellcheck="false"></textarea>
-        <div class="panel-footer">
-          <button class="small-btn" id="copy-json" title="Copy to clipboard">Copy</button>
-          <div class="error-message" id="json-error"></div>
-        </div>
-      </section>
+
+        <section class="guide-section" id="what-is-messagepack">
+          <h2>What is MessagePack?</h2>
+          <div class="guide-body">
+            <p>
+              <a href="https://msgpack.org/">MessagePack</a> is a binary serialization format. It carries the same kinds of values as JSON
+              (maps, arrays, strings, numbers, booleans and null) and adds raw binary data and extension types such as timestamps, but it
+              stores them as compact bytes instead of text.
+            </p>
+            <p>
+              The format saves space by packing a value's type and length into a single prefix byte whenever it can. According to the
+              <a href="https://github.com/msgpack/msgpack/blob/master/spec.md">MessagePack specification</a>, integers from 0 to 127 take
+              one byte, a string of up to 31 bytes needs one extra byte, and a map or array with up to 15 items has a one-byte header. The
+              JSON text <code>{"compact":true,"schema":0}</code> therefore shrinks from 27 bytes to 18 bytes, which is 33% smaller.
+            </p>
+            <p>
+              Because the result is binary, it cannot be read in a log file or a terminal. Programs usually print it as Base64, as hex or
+              as a byte array, and those are the forms this converter accepts.
+            </p>
+          </div>
+        </section>
+
+        <section class="guide-section" id="formats">
+          <h2>Supported formats: Base64, Hex and Go []byte</h2>
+          <div class="guide-body">
+            <p>
+              The three buttons at the top of the MsgPack panel select how the MessagePack bytes are written. The same format is used for
+              the input when you decode and for the output when you encode. Every example below is the same four bytes, the MessagePack
+              encoding of <code>{"a":1}</code>.
+            </p>
+            <h3>Base64 strings</h3>
+            <p>
+              Standard Base64 text, for example <code>gaFhAQ==</code>. Spaces and line breaks inside the text are ignored and the trailing
+              <code>=</code> padding is optional. The URL-safe alphabet that uses <code>-</code> and <code>_</code> is not supported.
+            </p>
+            <h3>Hex strings</h3>
+            <p>
+              Hexadecimal byte pairs, for example <code>81 a1 61 01</code>. Spaces, commas, line breaks and <code>0x</code> prefixes are
+              ignored, so <code>81a16101</code> and <code>0x81, 0xa1, 0x61, 0x01</code> are read the same way. Encoded output is written
+              as lowercase pairs separated by spaces.
+            </p>
+            <h3>Go []byte values</h3>
+            <p>
+              A Go byte slice literal, for example <code>[]byte{0x81, 0xa1, 0x61, 0x01}</code>. Plain lists in braces or square brackets
+              are accepted as well, with each value written in decimal from 0 to 255 or in hex with a <code>0x</code> prefix. The text
+              that Go prints for <code>fmt.Println(data)</code>, such as <code>[129 161 97 1]</code>, can therefore be pasted directly.
+            </p>
+          </div>
+        </section>
+
+        <section class="guide-section" id="decode">
+          <h2>How to decode MsgPack to JSON</h2>
+          <div class="guide-body">
+            <ol>
+              <li>Select the format of your data with the <strong>Base64</strong>, <strong>Hex</strong> or <strong>[]byte</strong> button.</li>
+              <li>Paste the MessagePack data into the MsgPack panel.</li>
+              <li>
+                Press <strong>Decode</strong>, or press <kbd>Ctrl</kbd>+<kbd>Enter</kbd> (<kbd>⌘</kbd>+<kbd>Enter</kbd> on macOS) while the
+                cursor is in the MsgPack panel.
+              </li>
+              <li>Read the JSON in the JSON panel. It is indented with two spaces, and <strong>Copy</strong> puts it on the clipboard.</li>
+            </ol>
+            <p>
+              If the input cannot be read, a short error message appears at the bottom of the MsgPack panel. Typical causes are a hex
+              string with an odd number of digits, a byte value above 255, or MessagePack data that is cut off before its end. Select the
+              format before you paste: if the JSON panel already holds a value, switching format re-encodes that value and replaces what
+              is in the MsgPack panel.
+            </p>
+          </div>
+        </section>
+
+        <section class="guide-section" id="encode">
+          <h2>How to encode JSON to MsgPack</h2>
+          <div class="guide-body">
+            <ol>
+              <li>Type or paste valid JSON into the JSON panel.</li>
+              <li>Select the output format: <strong>Base64</strong>, <strong>Hex</strong> or <strong>[]byte</strong>.</li>
+              <li>
+                Press <strong>Encode</strong>, or press <kbd>Ctrl</kbd>+<kbd>Enter</kbd> while the cursor is in the JSON panel.
+              </li>
+              <li>Copy the MessagePack from the MsgPack panel.</li>
+            </ol>
+            <p>
+              Whenever the JSON panel contains JSON, choosing a different format button encodes it again and replaces the contents of the
+              MsgPack panel, so you can get one value as Base64, as hex and as a Go byte slice without retyping it. Whole numbers up to
+              9,007,199,254,740,991 in either direction are written in the smallest MessagePack integer type that fits; larger numbers and
+              numbers with a fraction are written as 64-bit floats.
+            </p>
+          </div>
+        </section>
+
+        <section class="guide-section" id="example">
+          <h2>Example: one value in every format</h2>
+          <div class="guide-body">
+            <p>
+              The JSON object below is 27 bytes of text. As MessagePack it is 18 bytes: 1 byte for the two-entry map, 8 for the key
+              <code>compact</code>, 1 for <code>true</code>, 7 for the key <code>schema</code> and 1 for the integer 0. To get the JSON
+              back, select a format, paste the matching row into the MsgPack panel and press Decode.
+            </p>
+            <table class="format-table">
+              <caption>
+                One value written as JSON and as MessagePack in each supported format.
+              </caption>
+              <tbody>
+                <tr>
+                  <th scope="row">JSON</th>
+                  <td><code>{"compact":true,"schema":0}</code></td>
+                </tr>
+                <tr>
+                  <th scope="row">Base64</th>
+                  <td><code>gqdjb21wYWN0w6ZzY2hlbWEA</code></td>
+                </tr>
+                <tr>
+                  <th scope="row">Hex</th>
+                  <td><code>82 a7 63 6f 6d 70 61 63 74 c3 a6 73 63 68 65 6d 61 00</code></td>
+                </tr>
+                <tr>
+                  <th scope="row">Go []byte</th>
+                  <td>
+                    <code>[]byte{0x82, 0xa7, 0x63, 0x6f, 0x6d, 0x70, 0x61, 0x63, 0x74, 0xc3, 0xa6, 0x73, 0x63, 0x68, 0x65, 0x6d, 0x61, 0x00}</code>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="guide-section" id="faq">
+          <h2>Frequently asked questions</h2>
+          <div class="guide-body">
+            <h3>What is MessagePack (MsgPack)?</h3>
+            <p>
+              MessagePack, often shortened to MsgPack, is a binary serialization format. It holds the same kind of structured data as JSON
+              but encodes it as compact bytes instead of text, so messages are smaller.
+            </p>
+            <h3>How do I decode MsgPack Base64 to JSON?</h3>
+            <p>Select Base64, paste the MsgPack data into the MsgPack panel and press Decode. The JSON result appears in the JSON panel.</p>
+            <h3>Is MsgPack Converter free to use?</h3>
+            <p>Yes. MsgPack Converter is free and open source under the MIT License, and the source code is on GitHub.</p>
+            <h3>Is my data uploaded to a server?</h3>
+            <p>
+              No. Decoding and encoding are done by JavaScript in your browser, and the converter never sends the contents of either
+              panel anywhere. The <a href="/msgpack-converter/privacy/">privacy page</a> lists the third-party services that the site loads.
+            </p>
+            <h3>Can I paste a Go byte slice printed with fmt.Println?</h3>
+            <p>
+              Yes. Select []byte and paste it as printed, for example [129 161 97 1]. Decimal values, 0x hex values and the []byte{...}
+              literal syntax are all accepted.
+            </p>
+            <h3>Why is MessagePack smaller than JSON?</h3>
+            <p>
+              MessagePack does not need the quotes, colons, commas and brackets that JSON uses as text. It writes a short type and length
+              prefix instead (one byte for small values), and small integers, true, false and null each take a single byte.
+            </p>
+            <h3>How are binary and timestamp values shown?</h3>
+            <p>
+              JSON has no type for them. A MessagePack binary value is shown as an object that lists its bytes by index, and a timestamp
+              is shown as an ISO 8601 date string. Integers above 9,007,199,254,740,991 lose precision because they are read as
+              JavaScript numbers.
+            </p>
+            <h3>Which library does the converter use?</h3>
+            <p>
+              It uses the <a href="https://github.com/msgpack/msgpack-javascript">@msgpack/msgpack</a> library, the JavaScript implementation
+              published by the MessagePack organization, loaded from the jsDelivr CDN.
+            </p>
+          </div>
+        </section>
+
+        <section class="guide-section" id="about">
+          <h2>About this tool</h2>
+          <div class="guide-body">
+            <p>
+              MsgPack Converter is maintained by ref45638 and has been online since May 2022. Hex support was added in January 2026, and
+              the current version, 2.0, uses a split-view layout that was introduced in February 2026. The page is plain HTML, CSS and
+              JavaScript with no build step, and it is hosted on GitHub Pages.
+            </p>
+            <ul>
+              <li><a href="/msgpack-converter/about/">About MsgPack Converter</a>: who maintains it and how it has changed</li>
+              <li><a href="/msgpack-converter/privacy/">Privacy</a>: what happens to the data you paste and which third-party services load</li>
+              <li><a href="/msgpack-converter/about/#contact">Contact</a>: report a bug or ask a question</li>
+              <li><a href="/msgpack-converter/about/#corrections">Corrections</a>: report a mistake in this guide</li>
+              <li><a href="https://github.com/ref45638/msgpack-converter">Source code on GitHub</a>, released under the MIT License</li>
+            </ul>
+          </div>
+        </section>
+      </article>
     </main>
 
     <!-- Footer -->
     <footer class="site-footer">
       <p>Built with <em>@msgpack/msgpack</em>. No data leaves your browser.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/msgpack-converter/">Home</a>
+        <a href="#guide">Guide</a>
+        <a href="#faq">FAQ</a>
+        <a href="/msgpack-converter/about/">About</a>
+        <a href="/msgpack-converter/privacy/">Privacy</a>
+        <a href="/msgpack-converter/about/#contact">Contact</a>
+        <a href="https://github.com/ref45638/msgpack-converter">GitHub</a>
+        <a href="/msgpack-converter/llms.txt">llms.txt</a>
+      </nav>
     </footer>
 
     <!-- MsgPack Library -->

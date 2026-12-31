@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About MsgPack Converter | Maintainer, History and Contact</title>
+    <meta
+      name="description"
+      content="Who maintains MsgPack Converter, why the tool exists, how it has changed since 2022 and how to report a bug or get in touch."
+    />
+    <meta name="author" content="ref45638" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://ref45638.github.io/msgpack-converter/about/" />
+    <link rel="describedby" href="https://ref45638.github.io/msgpack-converter/llms.txt" />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MsgPack Converter" />
+    <meta property="og:url" content="https://ref45638.github.io/msgpack-converter/about/" />
+    <meta property="og:title" content="About MsgPack Converter | Maintainer, History and Contact" />
+    <meta property="og:description" content="Who maintains MsgPack Converter, why the tool exists, how it has changed since 2022 and how to get in touch." />
+    <meta property="og:image" content="https://ref45638.github.io/msgpack-converter/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="About MsgPack Converter | Maintainer, History and Contact" />
+    <meta name="twitter:description" content="Who maintains MsgPack Converter, why the tool exists, how it has changed since 2022 and how to get in touch." />
+    <meta name="twitter:image" content="https://ref45638.github.io/msgpack-converter/og-image.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "AboutPage",
+        "name": "About MsgPack Converter",
+        "url": "https://ref45638.github.io/msgpack-converter/about/",
+        "inLanguage": "en",
+        "datePublished": "2026-12-30",
+        "dateModified": "2026-12-30",
+        "isPartOf": { "@type": "WebSite", "@id": "https://ref45638.github.io/msgpack-converter/#website", "name": "MsgPack Converter", "url": "https://ref45638.github.io/msgpack-converter/" },
+        "about": { "@type": "WebApplication", "name": "MsgPack Converter", "url": "https://ref45638.github.io/msgpack-converter/" },
+        "author": { "@type": "Person", "@id": "https://ref45638.github.io/msgpack-converter/#author", "name": "ref45638", "url": "https://github.com/ref45638" }
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&family=JetBrains+Mono:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <header class="compact-header">
+      <div class="header-inner">
+        <p class="site-title">
+          <a href="/msgpack-converter/">MsgPack <span class="title-light">Converter</span></a>
+        </p>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="/msgpack-converter/">Converter</a>
+          <a href="/msgpack-converter/#guide">Guide</a>
+          <a href="/msgpack-converter/privacy/">Privacy</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <article class="page">
+        <p class="eyebrow">About</p>
+        <h1>About MsgPack Converter</h1>
+        <p class="lede">
+          MsgPack Converter is a free, open-source web tool that turns MessagePack data into JSON and JSON into MessagePack. It is built
+          and maintained by ref45638 and has been online since May 2022.
+        </p>
+        <p class="byline">Last updated <time datetime="2026-12-30">December 30, 2026</time></p>
+
+        <h2>Why it exists</h2>
+        <p>
+          MessagePack is compact because it is binary, and that makes it awkward to inspect. A payload usually reaches a developer as a
+          Base64 string in a log, a hex dump from a network capture or a byte slice printed by a Go program. The converter makes that one
+          job quick: paste the bytes in the form you have them, read the JSON, and encode a corrected value back when you need to. It runs
+          in the browser, so nothing has to be installed and the data stays on your machine.
+        </p>
+
+        <h2>Who maintains it</h2>
+        <p>
+          The tool is written and maintained by <a href="https://github.com/ref45638" rel="author">ref45638</a>. The source code is public
+          in the <a href="https://github.com/ref45638/msgpack-converter">ref45638/msgpack-converter</a> repository on GitHub and is
+          released under the MIT License.
+        </p>
+
+        <h2>Project history</h2>
+        <ul>
+          <li><time datetime="2022-05-06">May 6, 2022</time>: first version published.</li>
+          <li><time datetime="2026-01-19">January 19, 2026</time>: hex support added.</li>
+          <li><time datetime="2026-02-12">February 12, 2026</time>: interface redesigned as the current split-view layout.</li>
+          <li><time datetime="2026-12-30">December 30, 2026</time>: usage guide, FAQ, About page and Privacy page added.</li>
+        </ul>
+
+        <h2>How it is built</h2>
+        <ul>
+          <li>Plain HTML, CSS and JavaScript, with no build step and no server-side code.</li>
+          <li>
+            MessagePack encoding and decoding by
+            <a href="https://github.com/msgpack/msgpack-javascript">@msgpack/msgpack</a>, loaded from the jsDelivr CDN.
+          </li>
+          <li>Hosted as a static site on GitHub Pages.</li>
+        </ul>
+
+        <h2 id="contact">Contact the maintainer</h2>
+        <p>
+          Bug reports, questions and feature requests are welcome as
+          <a href="https://github.com/ref45638/msgpack-converter/issues">issues on GitHub</a>. You can also reach the maintainer through
+          the <a href="https://github.com/ref45638">ref45638 profile on GitHub</a>.
+        </p>
+
+        <h2 id="corrections">Corrections and updates</h2>
+        <p>
+          If something in the guide, the FAQ or these pages is wrong or out of date, report it as an
+          <a href="https://github.com/ref45638/msgpack-converter/issues">issue on GitHub</a>. Corrections are made in the public
+          repository, so every change to the pages is recorded in its commit history.
+        </p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <p>Built with <em>@msgpack/msgpack</em>. Conversions run in your browser.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/msgpack-converter/">Home</a>
+        <a href="/msgpack-converter/#guide">Guide</a>
+        <a href="/msgpack-converter/#faq">FAQ</a>
+        <a href="/msgpack-converter/about/">About</a>
+        <a href="/msgpack-converter/privacy/">Privacy</a>
+        <a href="/msgpack-converter/about/#contact">Contact</a>
+        <a href="https://github.com/ref45638/msgpack-converter">GitHub</a>
+      </nav>
+    </footer>
+  </body>
+</html>

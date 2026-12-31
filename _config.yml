@@ -1,0 +1,4 @@
+# GitHub Pages (Jekyll): treat Markdown files without front matter as plain static files,
+# so index.md is served only as raw Markdown and is never rendered into a page that competes with index.html.
+optional_front_matter:
+  enabled: false
